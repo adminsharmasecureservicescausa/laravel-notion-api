@@ -310,7 +310,7 @@ class EndpointBlocksTest extends NotionApiTest
     /**
      * @dataProvider classProvider
      */
-    public function classProvider(): array
+    public static function classProvider(): array
     {
         return [
             [BulletedListItem::class],
